@@ -27,6 +27,7 @@ What you see here is the home page of the app. There're a lot of things shown he
 (3) Tech Stack
 
 ```txt
+Languages: JavaScript/JSX, Python, HTML, CSS, SQL
 Frontend: React, Vite, Axios, Mapbox GL
 Backend: Flask, Flask-CORS, psycopg2
 Database: PostgreSQL/PostGIS
