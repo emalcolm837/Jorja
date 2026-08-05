@@ -68,7 +68,7 @@ export default function JobsTable({ jobs }) {
   };
 
     return (
-        <div className="jobs-table-scroll">
+        <div className="jobs-table-shell">
             <div className="jobs-table">
                 <div className="jobs-table-row jobs-table-header">
                     <button className="jobs-table-sort-button" type="button" onClick={() => toggleSort('company')}>
@@ -113,16 +113,16 @@ export default function JobsTable({ jobs }) {
                     {sortedJobs.map((job) => (
                         <div className="jobs-table-row job-row" key={job.id}>
                             <div className="jobs-table-cell">{job.company}</div>
-                            <div className="jobs-table-cell jobs-table-scroll">{job.job_title}</div>
+                            <div className="jobs-table-cell jobs-table-cell-scroll">{job.job_title}</div>
                             <div className="jobs-table-cell">{job.field}</div>
                             <div className="jobs-table-cell">{job.location}</div>
                             <div className="jobs-table-cell">{job.salary_min}</div>
                             <div className="jobs-table-cell">{job.salary_max}</div>
                             <div className="jobs-table-cell">{job.schedule}</div>
                             <div className="jobs-table-cell">{job.commute_minutes}</div>
-                            <div className="jobs-table-cell jobs-table-scroll">{formatDate(job.date_applied)}</div>
+                            <div className="jobs-table-cell jobs-table-cell-scroll">{formatDate(job.date_applied)}</div>
                             <div className="jobs-table-cell">{job.status}</div>
-                            <div className="jobs-table-cell jobs-table-scroll">{job.address}</div>
+                            <div className="jobs-table-cell jobs-table-cell-scroll">{job.address}</div>
                             <div className="jobs-table-cell">{job.score}</div>
                         </div>
                     ))}
